@@ -20,3 +20,7 @@ https://docs.google.com/spreadsheets/d/1Kqc-eLPxLhISI34VFgLM29-BG98bGL6f/edit?us
 * Doctor Workload
 * Total Visit (2023–2025)
 * Total Lab Test Conducted
+
+
+## Dashboard Interaction
+
