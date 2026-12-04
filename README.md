@@ -7,3 +7,16 @@ This project focuses on analyzing healthcare operational and patient data to und
 https://docs.google.com/spreadsheets/d/1Kqc-eLPxLhISI34VFgLM29-BG98bGL6f/edit?usp=sharing&ouid=110722448340389179390&rtpof=true&sd=true
 
 
+## Questions(KPI)
+
+* Total Patients
+* Total Doctors
+* Avg Cost
+* Total Revenue
+* Avg Age
+* Follow Up Rate
+* Top 5 Diagnosed Condition
+* Lab Result Distribution
+* Doctor Workload
+* Total Visit (2023–2025)
+* Total Lab Test Conducted
