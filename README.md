@@ -38,4 +38,7 @@ https://github.com/swap20004/Axon-Healthcare-Analytics-Dashboard/blob/main/Scree
 * Added interactive filters (Visit Type, Specialty, Gender, and Reset) to allow dynamic exploration of healthcare data
 
 
+## Dashboard
+
+<img width="1376" height="783" alt="Screenshot 2026-12-04 165909" src="https://github.com/user-attachments/assets/cc7a15d3-a4c6-4852-b3fb-e97fac0a1376" />
 
