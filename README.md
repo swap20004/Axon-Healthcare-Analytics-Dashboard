@@ -42,3 +42,11 @@ https://github.com/swap20004/Axon-Healthcare-Analytics-Dashboard/blob/main/Scree
 
 <img width="1376" height="783" alt="Screenshot 2026-12-04 165909" src="https://github.com/user-attachments/assets/cc7a15d3-a4c6-4852-b3fb-e97fac0a1376" />
 
+
+## Project Insights
+
+* The hospital network serves 10,000 patients across 1,000 doctors, generating a total revenue of 30.65M with an average treatment cost of 524.75 and an average      patient age of 49.
+* Top diagnosed conditions are led by Migraine (2,039), Hypertension (2,011), and Asthma (2,009), followed closely by Healthy checkups (1,981) and Diabetes (1,960).
+* Total visits increased from 3,966 in 2023 to 4,927 in 2024 before dropping to 1,107 in 2025.
+* Diagnostic lab tests are evenly distributed across CT Scan (21%), X-Ray (20%), MRI (20%), Urine Test (20%), and Blood Test (19%), while lab results are split       nearly equally among Abnormal (34%), Pending (33%), and Normal (33%).
+* Follow-up rate stands at an even 50% Yes and 50% No, while doctor workload peaks at 29 cases led by Elaine Garrison.
