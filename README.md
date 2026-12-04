@@ -27,4 +27,15 @@ https://docs.google.com/spreadsheets/d/1Kqc-eLPxLhISI34VFgLM29-BG98bGL6f/edit?us
 https://github.com/swap20004/Axon-Healthcare-Analytics-Dashboard/blob/main/Screenshot%202026-12-04%20165909.png
 
 
+## Process
+
+* Used a healthcare dataset containing patient details, visit types, specialties, diagnosed conditions, lab tests, treatment costs, and doctor assignments.
+* Performed data cleaning and preprocessing using Microsoft Excel.
+* Handled missing values and ensured proper formatting for analysis.
+* Structured the dataset for visualization and created calculated measures for healthcare KPIs such as Total Revenue, Avg Cost, and Follow Up Rate.
+* Imported the cleaned dataset into Power BI / Tableau.
+* Created multiple visualizations across patient demographics, diagnoses, lab results, and physician workload.
+* Added interactive filters (Visit Type, Specialty, Gender, and Reset) to allow dynamic exploration of healthcare data
+
+
 
